@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./logo-horizontal-branca-corte.png" alt="Logo Fundepes" width="350">
+  <img src="https://github.com/Fundepes-TI/.github/blob/main/logo-horizontal-branca-corte.png" alt="Logo Fundepes" width="350">
 </p>
 
 # Quem Somos
